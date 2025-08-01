@@ -1,0 +1,14 @@
+/* src/App.css */
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #552a2a;
+}
+
+h1 {
+  color: #90b937;
+  margin-bottom: 30px;
+}

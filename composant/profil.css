@@ -1,0 +1,65 @@
+/* src/components/Profile/Profile.css */
+.profile-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .profile-toggle-btn {
+    background-color: #4a89dc;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: background-color 0.3s;
+  }
+  
+  .profile-toggle-btn:hover {
+    background-color: #3b7dd8;
+  }
+  
+  .profile-timer {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .profile-card {
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4a89dc;
+  }
+  
+  .profile-info h3 {
+    margin: 0 0 5px 0;
+    color: #333;
+  }
+  
+  .profile-info h4 {
+    margin: 0 0 10px 0;
+    color: #666;
+    font-weight: normal;
+  }
+  
+  .profile-info p {
+    color: #444;
+    line-height: 1.5;
+    margin: 0;
+  }
